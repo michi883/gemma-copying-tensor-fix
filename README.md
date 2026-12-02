@@ -1,7 +1,5 @@
 # Fixing Gemma's copying errors by changing one tensor — evidence package
 
-**Author:** Michi Yamamoto, UserLab · **Research contact:** michi@userlab.org · **GitHub:** [michi883](https://github.com/michi883)
-
 Data, scripts and checks behind the paper *"Fixing Gemma's Copying Errors by Changing One Tensor"* (Kaggle Gemma 4 Developer Agent Paper Track). The package is meant for independent checking: the per-item records behind every number, the scripts that produced them, and a checker you can run in seconds without a GPU.
 
 > **Scope.** One model release, one tensor, selected test sets. These results show a targeted repair of a specific copying weakness. They do **not** measure general coding ability, and the test sets were enriched for the vulnerable pattern (see [Limits](#limits)).
